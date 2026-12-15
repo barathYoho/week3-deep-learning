@@ -1,0 +1,63 @@
+SUPPORT TICKET DATASET SUMMARY
+==============================
+
+Total records: 600
+Training records: 420
+Validation records: 90
+Testing records: 90
+
+CATEGORY COUNTS
+category
+Technical    120
+Billing      120
+Account      120
+Delivery     120
+Product      120
+
+PRIORITY COUNTS
+priority
+Low       200
+Medium    200
+High      200
+
+TRAINING CATEGORY COUNTS
+category
+Account      84
+Billing      84
+Delivery     84
+Product      84
+Technical    84
+
+TRAINING PRIORITY COUNTS
+priority
+High      140
+Low       140
+Medium    140
+
+VALIDATION CATEGORY COUNTS
+category
+Account      18
+Billing      18
+Delivery     18
+Product      18
+Technical    18
+
+VALIDATION PRIORITY COUNTS
+priority
+High      30
+Low       30
+Medium    30
+
+TESTING CATEGORY COUNTS
+category
+Account      18
+Billing      18
+Delivery     18
+Product      18
+Technical    18
+
+TESTING PRIORITY COUNTS
+priority
+High      30
+Low       30
+Medium    30
