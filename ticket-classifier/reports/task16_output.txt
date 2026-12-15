@@ -1,0 +1,100 @@
+TASK 16 - BASELINE MODEL RESULTS
+=============================================
+
+CATEGORY MODEL
+Accuracy: 1.0000
+Macro F1: 1.0000
+
+PRIORITY MODEL
+Accuracy: 1.0000
+Macro F1: 1.0000
+
+CATEGORY BEST PARAMETERS
+ngram_range: (1, 1)
+C: 0.1
+
+PRIORITY BEST PARAMETERS
+ngram_range: (1, 1)
+C: 0.1
+
+10 LEAST-CONFIDENT TICKETS
+
+Ticket 1
+Text: my order has not arrived yet. this issue is urgent and needs immediate attention. reference number: tkt0451
+Actual category: Delivery
+Predicted category: Delivery
+Actual priority: High
+Predicted priority: High
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 2
+Text: i want to update my registered email address. this issue is urgent and needs immediate attention. reference number: tkt0359
+Actual category: Account
+Predicted category: Account
+Actual priority: High
+Predicted priority: High
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 3
+Text: i want to update my registered email address. this issue is urgent and needs immediate attention. reference number: tkt0339
+Actual category: Account
+Predicted category: Account
+Actual priority: High
+Predicted priority: High
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 4
+Text: i need help with my refund request. this issue is urgent and needs immediate attention. reference number: tkt0203
+Actual category: Billing
+Predicted category: Billing
+Actual priority: High
+Predicted priority: High
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 5
+Text: i need help with my refund request. this issue is urgent and needs immediate attention. reference number: tkt0223
+Actual category: Billing
+Predicted category: Billing
+Actual priority: High
+Predicted priority: High
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 6
+Text: i want to update my registered email address. i would appreciate a response soon. reference number: tkt0294
+Actual category: Account
+Predicted category: Account
+Actual priority: Medium
+Predicted priority: Medium
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 7
+Text: i want to update my registered email address. i would appreciate a response soon. reference number: tkt0304
+Actual category: Account
+Predicted category: Account
+Actual priority: Medium
+Predicted priority: Medium
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 8
+Text: the system becomes very slow during usage. this issue is urgent and needs immediate attention. reference number: tkt0104
+Actual category: Technical
+Predicted category: Technical
+Actual priority: High
+Predicted priority: High
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 9
+Text: i want to update my registered email address. please help me whenever possible. reference number: tkt0244
+Actual category: Account
+Predicted category: Account
+Actual priority: Low
+Predicted priority: Low
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
+
+Ticket 10
+Text: i want to update my registered email address. please help me whenever possible. reference number: tkt0279
+Actual category: Account
+Predicted category: Account
+Actual priority: Low
+Predicted priority: Low
+Possible reason: The prediction is correct, but the model has relatively lower confidence.
